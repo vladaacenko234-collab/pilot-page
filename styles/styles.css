@@ -1,0 +1,22 @@
+html {
+  background-color: rgb(242, 193, 201); /* Общий розовый фон вокруг сайта */
+}
+
+body {
+  max-width: 750px;          /* Делаем саму страницу ещё компактнее */
+  margin: 40px auto;
+  padding: 80px;             /* Внутренние отступы внутри белой карточки */
+  background-color: #dbcdda; /* Белый фон самой страницы, чтобы были видны её края */
+  border-radius: 16px;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+img {
+  display: block;            /* Превращаем картинку из строчной в блочную */
+  margin: 25px auto 0;       /* Ставим её ровно по центру */
+  width: 600px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
