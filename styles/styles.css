@@ -2,6 +2,10 @@ html {
   background-color: rgb(242, 193, 201); /* Общий розовый фон вокруг сайта */
 }
 
+h1 {
+  text-align: center;
+}
+
 body {
   max-width: 750px;          /* Делаем саму страницу ещё компактнее */
   margin: 40px auto;
@@ -10,6 +14,10 @@ body {
   border-radius: 16px;
   font-family: Arial, sans-serif;
   line-height: 1.6;
+}
+.center-text {
+  text-align: center;
+  font-weight: bold; /* По желанию: сделает фразу чуть акцентнее */
 }
 
 img {
