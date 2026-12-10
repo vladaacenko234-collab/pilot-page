@@ -105,3 +105,33 @@ h2 {
   margin: 12px 0 4px;
   font-size: 15px;
 }
+* {
+  box-sizing: border-box;
+}
+
+.pilots-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.pilot-card {
+  flex: 1 1 200px;
+}
+
+@media (max-width: 600px) {
+  body {
+    margin: 12px;
+    padding: 24px 18px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .pilots-gallery {
+    flex-direction: column;
+  }
+}
